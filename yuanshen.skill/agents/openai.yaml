@@ -1,0 +1,8 @@
+interface:
+  display_name: "源神"
+  short_description: "国内服务器镜像源诊断与修复"
+  brand_color: "#16A34A"
+  default_prompt: "Use $yuanshen to diagnose this China mainland Linux server and safely configure package manager mirrors."
+policy:
+  allow_implicit_invocation: true
+
